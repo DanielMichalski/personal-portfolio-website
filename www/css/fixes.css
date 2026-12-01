@@ -41,7 +41,7 @@
     #home .title-heading .mt-4 { margin-top: 12px !important; }
 }
 
-/* Background video: hidden until it plays, so YouTube's play button never shows (see jquery.mb.YTPlayer.init.js) */
+/* Background video: hidden unless it plays (see jquery.mb.YTPlayer.init.js, which also hides YouTube's button) */
 #home .mbYTP_wrapper { opacity: 0 !important; }
 #home.video-playing .mbYTP_wrapper { opacity: 1 !important; transition: opacity 0.5s; }
 
