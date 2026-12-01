@@ -50,6 +50,14 @@
 #home .mbYTP_wrapper { opacity: 0 !important; }
 #home.video-playing .mbYTP_wrapper { opacity: 1 !important; transition: opacity 0.5s; }
 
+/* Strengths panel under "About me" */
+.strength-title { font-size: 17px !important; line-height: 1.4; }
+.strength-note { color: #d9dce3; font-size: 14px; line-height: 1.6; }
+
+@media (max-width: 374px) {
+    .strength-title { font-size: 15px !important; }
+}
+
 /* Timeline */
 .tech-tags { display: flex; flex-wrap: wrap; margin-top: 12px; }
 .tech-tags span { margin: 0 6px 6px 0; padding: 2px 10px; border: 1px solid #ced4da; border-radius: 20px; color: #3c4858; font-size: 12px; }

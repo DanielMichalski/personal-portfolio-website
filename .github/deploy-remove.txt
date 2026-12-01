@@ -5,6 +5,8 @@
 # State file of the previous FTP deploy action
 .ftp-deploy-sync-state.json
 
+js/counter/counter.init.js
+js/counter/
 css/slick-slider/owl.carousel.min.css
 css/slick-slider/owl.theme.css
 css/slick-slider/owl.transitions.css
