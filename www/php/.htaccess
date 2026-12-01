@@ -1,0 +1,3 @@
+<FilesMatch "^(config|config\.example|contact-lib)\.php$">
+    Require all denied
+</FilesMatch>

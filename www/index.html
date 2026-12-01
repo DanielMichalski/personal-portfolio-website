@@ -3,39 +3,6 @@
 <head>
     <meta charset="UTF-8">
 
-    <!-- reCAPTCHA   -->
-    <script src="https://www.google.com/recaptcha/api.js?render=6LeNf1IeAAAAAMDOwSr7p2GHWM1XHeTsXXNuQMlZ"></script>
-
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-20800630-4"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-
-        function gtag() {
-            dataLayer.push(arguments);
-        }
-
-        gtag('js', new Date());
-
-        gtag('config', 'UA-20800630-4');
-    </script>
-
-    <!-- Google Tag Manager -->
-    <script>(function (w, d, s, l, i) {
-        w[l] = w[l] || [];
-        w[l].push({
-            'gtm.start':
-                new Date().getTime(), event: 'gtm.js'
-        });
-        const f = d.getElementsByTagName(s)[0],
-            j = d.createElement(s), dl = l !== 'dataLayer' ? '&l=' + l : '';
-        j.async = true;
-        j.src =
-            'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
-        f.parentNode.insertBefore(j, f);
-    })(window, document, 'script', 'dataLayer', 'GTM-W8RTTHT');</script>
-    <!-- End Google Tag Manager -->
-
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <title>Daniel Michalski | Senior Full-Stack Engineer | Tech Lead | Personal Website</title>
     <meta name="description"
@@ -44,7 +11,39 @@
     <meta name="keywords"
           content="daniel michalski, daniel, michalski, senior full-stack engineer, tech lead, squad lead, java developer, microservices, spring boot, kafka, docker, kubernetes, angular, react, gdynia, cognizant, visa, payment processing">
 
-    <link rel="canonical" href="https://www.danielmichalski.com">
+    <link rel="preconnect" href="https://www.youtube.com">
+    <link rel="canonical" href="https://www.danielmichalski.com/">
+
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://www.danielmichalski.com/">
+    <meta property="og:title" content="Daniel Michalski | Senior Full-Stack Engineer | Tech Lead">
+    <meta property="og:description" content="14+ years in the Java ecosystem: microservices, payment processing and technical leadership.">
+    <meta property="og:image" content="https://www.danielmichalski.com/images/jpg/daniel-michalski-social.jpg">
+    <meta property="og:image:width" content="500">
+    <meta property="og:image:height" content="500">
+    <meta property="og:image:alt" content="Portrait of Daniel Michalski">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:creator" content="@d__michalski">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Daniel Michalski",
+        "url": "https://www.danielmichalski.com/",
+        "image": "https://www.danielmichalski.com/images/jpg/daniel-michalski-social.jpg",
+        "jobTitle": "Tech Lead",
+        "worksFor": {"@type": "Organization", "name": "Cognizant"},
+        "address": {"@type": "PostalAddress", "addressLocality": "Gdynia", "addressCountry": "PL"},
+        "knowsAbout": ["Java", "Kotlin", "Spring Boot", "Microservices", "Apache Kafka", "Payment processing"],
+        "sameAs": [
+            "https://www.linkedin.com/in/michalskidaniel/",
+            "https://github.com/DanielMichalski",
+            "https://stackoverflow.com/u/3041542",
+            "https://twitter.com/d__michalski"
+        ]
+    }
+    </script>
     <!-- Favicon -->
     <link rel="shortcut icon" href="images/icon/favicon.ico">
     <link rel="apple-touch-icon" sizes="120x120" href="images/icon/apple-touch-icon-120x120-precomposed.png">
@@ -55,25 +54,15 @@
     <link href="css/magnific/magnific-popup.css" rel="stylesheet" type="text/css">
     <!-- Icon -->
     <link href="css/icon/materialdesignicons.min.css" rel="stylesheet" type="text/css">
-    <!-- Slick slider-->
-    <link rel="stylesheet" href="css/slick-slider/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/slick-slider/owl.theme.css">
-    <link rel="stylesheet" href="css/slick-slider/owl.transitions.css">
     <!-- Animate on scroll -->
     <link rel="stylesheet" href="css/animate-on-scroll/aos.css">
     <!-- Custom Css -->
     <link href="css/style.css" rel="stylesheet" type="text/css" id="theme-opt">
     <link href="css/colors/default.css" rel="stylesheet" id="color-opt">
+    <link href="css/fixes.css?v=5" rel="stylesheet">
 </head>
 
 <body>
-<!-- Google Tag Manager (noscript) -->
-<noscript>
-    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W8RTTHT"
-            height="0" width="0" style="display:none;visibility:hidden"></iframe>
-</noscript>
-<!-- End Google Tag Manager (noscript) -->
-
 <nav class="navbar navbar-expand-lg fixed-top navbar-custom navbar-light sticky">
     <div class="container">
         <a class="navbar-brand mouse-down" href="#home">
@@ -105,46 +94,45 @@
             </ul>
 
             <ul class="list-unstyled mb-0 mt-2 mt-sm-0 social-icon light-social-icon">
-                <li class="list-inline-item"><a href="https://www.linkedin.com/in/michalskidaniel/" target="_blank"><i
+                <li class="list-inline-item"><a href="https://www.linkedin.com/in/michalskidaniel/" target="_blank" rel="noopener" aria-label="LinkedIn"><i
                         class="mdi mdi-linkedin"></i></a></li>
-                <li class="list-inline-item"><a href="https://github.com/danielmichalski" target="_blank"><i
+                <li class="list-inline-item"><a href="https://github.com/danielmichalski" target="_blank" rel="noopener" aria-label="GitHub"><i
                         class="mdi mdi-github-box"></i></a></li>
             </ul>
         </div>
     </div>
 </nav>
 
-<section class="bg-home d-table w-100" style="background-image:url('images/jpg/video.jpg')" id="home">
+<section class="bg-home d-flex align-items-center w-100" style="background-image:url('images/jpg/video.jpg')" id="home">
     <div class="bg-overlay bg-over-image"></div>
     <a id="video" class="player"
-       data-property="{videoURL:'https://www.youtube.com/watch?v=m5wisWO8TSA',containment:'#home',
-        showControls:false, autoPlay:true, loop:true, mute:true, startAt:0, opacity:1, optimizeDisplay:true,
-        useOnMobile:false, realfullscreen:true}"></a>
+       data-property='{"videoURL": "https://www.youtube.com/watch?v=m5wisWO8TSA", "containment": "#home",
+        "showControls": false, "autoPlay": true, "loop": true, "mute": true, "startAt": 0, "opacity": 1, "optimizeDisplay": true, "useOnMobile": false, "realfullscreen": true}'></a>
     <div class="container">
         <div class="row mt-5 mt-sm-0 justify-content-center">
             <div class="col-lg-12 text-center">
                 <div class="title-heading">
                     <div data-aos="fade"
-                         data-aos-delay="100"
-                         data-aos-duration="1500"
+                         data-aos-delay="0"
+                         data-aos-duration="600"
                          data-aos-mirror="true"
                          data-aos-once="false"
-                         data-aos-anchor-placement="top-bottom">
+                         data-aos-anchor-placement="top-bottom" data-aos-offset="0">
                         <img src="images/jpg/daniel-michalski.jpg" class="img-fluid rounded-circle"
                              alt="Daniel Michalski profile photo">
                     </div>
-                    <div data-aos="fade-up" data-aos-duration="1100" data-aos-delay="700" data-aos-mirror="true"
-                         data-aos-once="false" data-aos-anchor-placement="top-bottom">
+                    <div data-aos="fade-up" data-aos-duration="600" data-aos-delay="100" data-aos-mirror="true"
+                         data-aos-once="false" data-aos-anchor-placement="top-bottom" data-aos-offset="0">
                         <h1 class="heading text-primary mt-3">Daniel Michalski</h1>
                     </div>
-                    <div data-aos="fade-up" data-aos-duration="1500" data-aos-delay="700" data-aos-mirror="true"
-                         data-aos-once="false" data-aos-anchor-placement="top-bottom">
+                    <div data-aos="fade-up" data-aos-duration="600" data-aos-delay="200" data-aos-mirror="true"
+                         data-aos-once="false" data-aos-anchor-placement="top-bottom" data-aos-offset="0">
                         <h6 class="sub-title text-light">I am a <span
                                 class="simple-text-rotate text-primary">Tech Lead,Senior Full-Stack Engineer</span>
                         </h6>
                     </div>
-                    <div data-aos="fade" data-aos-duration="1600" data-aos-delay="1600" data-aos-mirror="true"
-                         data-aos-once="false" data-aos-anchor-placement="top-bottom">
+                    <div data-aos="fade" data-aos-duration="600" data-aos-delay="300" data-aos-mirror="true"
+                         data-aos-once="false" data-aos-anchor-placement="top-bottom" data-aos-offset="0">
                         <div class="mt-4">
                             <a href="#contact" class="btn btn-primary rounded mr-2 mb-2 mouse-down">Contact me</a>
                             <a href="#resume"
@@ -155,7 +143,7 @@
             </div>
         </div>
     </div>
-    <a href="#about" data-scroll-nav="1" class="mouse-icon mouse-icon-white rounded-pill bg-transparent mouse-down">
+    <a href="#about" aria-label="Scroll to About" data-scroll-nav="1" class="mouse-icon mouse-icon-white rounded-pill bg-transparent mouse-down">
         <span class="wheel position-relative d-block mover"></span>
     </a>
 </section>
@@ -174,16 +162,13 @@
             <div class="col-lg-7 col-md-7 mt-4 pt-2 mt-sm-0 pt-sm-0">
                 <div class="section-title mb-0 ml-lg-5 ml-md-3">
                     <h4 class="title text-primary mb-3">Daniel Michalski</h4>
-                    <h6 class="designation mb-3">
-                        <span class="element text-primary"
-                              data-elements="Tech Lead, Senior Full-Stack Engineer"></span>
-                    </h6>
-                    <p class="text-muted justify-text">I am a Senior Full-Stack Engineer | Tech Lead and Master of
+                    <h6 class="designation mb-3"><span class="text-primary">Tech Lead · Senior Full-Stack Engineer</span></h6>
+                    <p class="text-muted">I am a Senior Full-Stack Engineer | Tech Lead and Master of
                         Science in
                         Engineering with 14+ years of professional experience in the Java ecosystem,
                         specialising in microservices architecture and payment processing systems.
                         Currently leading a squad of 12 on a large-scale Visa project at Cognizant.</p>
-                    <p class="text-muted justify-text">Experienced in hands-on technical leadership - architecture
+                    <p class="text-muted">Experienced in hands-on technical leadership - architecture
                         design, code reviews, API specification and team mentoring across fintech and insurance domains.
                         Pioneering agentic AI workflows (Claude Code, MCP, sub-agents) across engineering teams.</p>
                     <img src="images/jpg/sign.jpg" height="27" alt="Sign">
@@ -210,7 +195,7 @@
         <div class="row">
             <div class="col-lg-3 col-md-4 col-12 mt-4 pt-2">
                 <div data-aos="zoom-in" data-aos-duration="500" data-aos-delay="10">
-                    <a href="https://github.com/DanielMichalski" target="_blank" class="test">
+                    <a href="https://github.com/DanielMichalski" target="_blank" rel="noopener" class="test">
                         <div class="interests-desc bg-light position-relative px-2 py-3 rounded">
                             <div class="hobbies d-flex align-items-center">
                                 <div class="text-center rounded-pill mr-4">
@@ -227,7 +212,7 @@
 
             <div class="col-lg-3 col-md-4 col-12 mt-4 pt-2">
                 <div data-aos="zoom-in" data-aos-delay="100" data-aos-duration="500">
-                    <a href="https://youtu.be/UnGaIvnOu7Y" target="_blank">
+                    <a href="https://youtu.be/UnGaIvnOu7Y" target="_blank" rel="noopener">
                         <div class="interests-desc bg-light position-relative px-2 py-3 rounded">
                             <div class="hobbies d-flex align-items-center">
                                 <div class="text-center rounded-pill mr-4">
@@ -244,7 +229,7 @@
 
             <div class="col-lg-3 col-md-4 col-12 mt-4 pt-2">
                 <div data-aos="zoom-in" data-aos-delay="200" data-aos-duration="500">
-                    <a href="https://www.strava.com/athletes/15343224" target="_blank">
+                    <a href="https://www.strava.com/athletes/15343224" target="_blank" rel="noopener">
                         <div class="interests-desc bg-light position-relative px-2 py-3 rounded">
                             <div class="hobbies d-flex align-items-center">
                                 <div class="text-center rounded-pill mr-4">
@@ -261,7 +246,7 @@
 
             <div class="col-lg-3 col-md-4 col-12 mt-4 pt-2">
                 <div data-aos="zoom-in" data-aos-delay="300" data-aos-duration="500">
-                    <a href="https://youtu.be/JP8bsd7LGow" target="_blank">
+                    <a href="https://youtu.be/JP8bsd7LGow" target="_blank" rel="noopener">
                         <div class="interests-desc bg-light position-relative px-2 py-3 rounded">
                             <div class="hobbies d-flex align-items-center">
                                 <div class="text-center rounded-pill mr-4">
@@ -278,7 +263,7 @@
 
             <div class="col-lg-3 col-md-4 col-12 mt-4 pt-2">
                 <div data-aos="zoom-in" data-aos-delay="400" data-aos-duration="500">
-                    <a href="https://youtu.be/CuhkZazCQSw" target="_blank">
+                    <a href="https://youtu.be/CuhkZazCQSw" target="_blank" rel="noopener">
                         <div class="interests-desc bg-light position-relative px-2 py-3 rounded">
                             <div class="hobbies d-flex align-items-center">
                                 <div class="text-center rounded-pill mr-4">
@@ -325,7 +310,7 @@
 
             <div class="col-lg-3 col-md-4 col-12 mt-4 pt-2">
                 <div data-aos="zoom-in" data-aos-delay="700" data-aos-duration="500">
-                    <a href="https://youtu.be/BmXIWRwA4wo" target="_blank">
+                    <a href="https://youtu.be/BmXIWRwA4wo" target="_blank" rel="noopener">
                         <div class="interests-desc bg-light position-relative px-2 py-3 rounded">
                             <div class="hobbies d-flex align-items-center">
                                 <div class="text-center rounded-pill mr-4">
@@ -450,7 +435,7 @@
                 <div data-aos="fade-up" data-aos-duration="600">
                     <div class="service-wrapper rounded position-relative text-center border border-footer p-4 pt-5 pb-5">
                         <div class="icon text-primary">
-                            <i data-feather="skip-back" class="fea icon-md"></i>
+                            <i data-feather="server" class="fea icon-md"></i>
                         </div>
                         <div class="content mt-4">
                             <h5 class="title">Backend languages</h5>
@@ -460,7 +445,7 @@
                             </p>
                         </div>
                         <div class="big-icon">
-                            <i data-feather="camera" class="fea icons"></i>
+                            <i data-feather="server" class="fea icons"></i>
                         </div>
                     </div>
                 </div>
@@ -470,7 +455,7 @@
                 <div data-aos="fade-up" data-aos-duration="600">
                     <div class="service-wrapper rounded position-relative text-center border border-footer p-4 pt-5 pb-5">
                         <div class="icon text-primary">
-                            <i data-feather="skip-forward" class="fea icon-md"></i>
+                            <i data-feather="code" class="fea icon-md"></i>
                         </div>
                         <div class="content mt-4">
                             <h5 class="title">Frontend frameworks</h5>
@@ -480,7 +465,7 @@
                             </p>
                         </div>
                         <div class="big-icon">
-                            <i data-feather="compass" class="fea icons"></i>
+                            <i data-feather="code" class="fea icons"></i>
                         </div>
                     </div>
                 </div>
@@ -556,12 +541,11 @@
                             </div>
                             <div class="col-lg-6 col-md-6 col-sm-6">
                                 <div data-aos="fade-up" data-aos-duration="1000">
-                                    <a href="https://www.cognizant.com" target="_blank">
+                                    <a href="https://www.cognizant.com" target="_blank" rel="noopener">
                                         <div class="event event-description-right rounded p-4 border float-left text-left">
                                             <h5 class="title mb-0 text-capitalize">Squad Lead</h5>
                                             <small class="company">Cognizant | European Payment Gateways (Visa)</small>
                                             <div class="timeline-subtitle mt-3 mb-0 text-muted">
-                                                Key responsibilities:
                                                 <ul>
                                                     <li>Lead a cross-functional squad of 12 on an enterprise payment
                                                         processing platform, pioneering agentic AI adoption with Claude
@@ -569,6 +553,7 @@
                                                     </li>
                                                 </ul>
                                             </div>
+                                            <div class="tech-tags"><span>Claude Code</span></div>
                                         </div>
                                     </a>
                                 </div>
@@ -580,18 +565,18 @@
                         <div class="row">
                             <div class="col-lg-6 col-md-6 col-sm-6 order-sm-1 order-2">
                                 <div data-aos="fade-up" data-aos-duration="1000">
-                                    <a href="https://www.cognizant.com" target="_blank">
+                                    <a href="https://www.cognizant.com" target="_blank" rel="noopener">
                                         <div class="event event-description-left rounded p-4 border float-left text-left">
                                             <h5 class="title mb-0 text-capitalize">Technical and Team Lead</h5>
                                             <small class="company">Cognizant | European Payment Gateways (Visa)</small>
                                             <div class="timeline-subtitle mt-3 mb-0 text-muted">
-                                                Key responsibilities:
                                                 <ul>
                                                     <li>Led a team of 4 Devs and 2 QAs while actively contributing as a
                                                         developer on a Visa payment processing platform
                                                     </li>
                                                 </ul>
                                             </div>
+                                            <div class="tech-tags"><span>Claude Code</span></div>
                                         </div>
                                     </a>
                                 </div>
@@ -613,13 +598,12 @@
                             </div>
                             <div class="col-lg-6 col-md-6 col-sm-6">
                                 <div data-aos="fade-up" data-aos-duration="1000">
-                                    <a href="https://www.cognizant.com" target="_blank">
+                                    <a href="https://www.cognizant.com" target="_blank" rel="noopener">
                                         <div class="event event-description-right rounded p-4 border float-left text-left">
                                             <h5 class="title mb-0 text-capitalize">Senior Full-Stack Developer</h5>
                                             <small class="company">Devbridge, a Cognizant company | Web platform for
                                                 financial reporting and SEC filing</small>
                                             <div class="timeline-subtitle mt-3 mb-0 text-muted">
-                                                Key responsibilities:
                                                 <ul>
                                                     <li>Designed and developed 20+ backend microservices in Java and
                                                         Node.js, deployed on AWS EKS
@@ -628,6 +612,7 @@
                                                     <li>Designed API specifications and database schemas</li>
                                                 </ul>
                                             </div>
+                                            <div class="tech-tags"><span>Java</span><span>Node.js</span><span>React</span><span>AWS EKS</span></div>
                                         </div>
                                     </a>
                                 </div>
@@ -639,13 +624,12 @@
                         <div class="row">
                             <div class="col-lg-6 col-md-6 col-sm-6 order-sm-1 order-2">
                                 <div data-aos="fade-up" data-aos-duration="1000">
-                                    <a href="https://www.marviq.com" target="_blank">
+                                    <a href="https://www.marviq.com" target="_blank" rel="noopener">
                                         <div class="event event-description-left rounded p-4 border float-left text-left">
                                             <h5 class="title mb-0 text-capitalize">Technical Lead</h5>
                                             <small class="company">Marviq | Web and Mobile platform for frontline
                                                 workers</small>
                                             <div class="timeline-subtitle mt-3 mb-0 text-muted">
-                                                Key responsibilities:
                                                 <ul>
                                                     <li>Led a team of 3 developers and 2 QAs on a mobile-first
                                                         enterprise platform
@@ -656,6 +640,7 @@
                                                     <li>Defined API specifications and database architecture</li>
                                                 </ul>
                                             </div>
+                                            <div class="tech-tags"><span>Java</span><span>Microservices</span><span>Angular</span><span>Ionic</span></div>
                                         </div>
                                     </a>
                                 </div>
@@ -677,13 +662,12 @@
                             </div>
                             <div class="col-lg-6 col-md-6 col-sm-6">
                                 <div data-aos="fade-up" data-aos-duration="1000">
-                                    <a href="https://apreel.com/" target="_blank">
+                                    <a href="https://apreel.com/" target="_blank" rel="noopener">
                                         <div class="event event-description-right rounded p-4 border float-left text-left">
                                             <h5 class="title mb-0 text-capitalize">Senior Full-Stack Developer</h5>
                                             <small class="company">Apreel | Insurance platforms - Aviva (UK), Warta
                                                 (PL)</small>
                                             <div class="timeline-subtitle mt-3 mb-0 text-muted">
-                                                Key responsibilities:
                                                 <ul>
                                                     <li>Delivered 4 insurance platform projects across 2 clients: Aviva
                                                         (UK) and Warta (PL)
@@ -696,6 +680,7 @@
                                                     </li>
                                                 </ul>
                                             </div>
+                                            <div class="tech-tags"><span>Java</span><span>Kotlin</span><span>Spring</span><span>Hibernate</span><span>Angular</span></div>
                                         </div>
                                     </a>
                                 </div>
@@ -703,22 +688,23 @@
                         </div>
                     </div>
 
+                    <div id="earlier-positions">
                     <div class="timeline-item mt-4">
                         <div class="row">
                             <div class="col-lg-6 col-md-6 col-sm-6 order-sm-1 order-2">
                                 <div data-aos="fade-up" data-aos-duration="1000">
-                                    <a href="https://asseco.com/" target="_blank">
+                                    <a href="https://asseco.com/" target="_blank" rel="noopener">
                                         <div class="event event-description-left rounded p-4 border float-left text-left">
                                             <h5 class="title mb-0 text-capitalize">Full-Stack Developer</h5>
                                             <small class="company">Infovide-Matrix | Web platform SLS (Gothaer)</small>
                                             <div class="timeline-subtitle mt-3 mb-0 text-muted">
-                                                Key responsibilities:
                                                 <ul>
                                                     <li>Developed backend services in Java/EJB and Thymeleaf/Apache
                                                         Struts frontends for Gothaer (SLS) and Polkomtel (EDI)
                                                     </li>
                                                 </ul>
                                             </div>
+                                            <div class="tech-tags"><span>Java</span><span>EJB</span><span>Thymeleaf</span><span>Apache Struts</span></div>
                                         </div>
                                     </a>
                                 </div>
@@ -740,19 +726,19 @@
                             </div>
                             <div class="col-lg-6 col-md-6 col-sm-6">
                                 <div data-aos="fade-up" data-aos-duration="1000">
-                                    <a href="https://www.comp.com.pl/" target="_blank">
+                                    <a href="https://www.comp.com.pl/" target="_blank" rel="noopener">
                                         <div class="event event-description-right rounded p-4 border float-left text-left">
                                             <h5 class="title mb-0 text-capitalize">Java Software Developer</h5>
                                             <small class="company">COMP CI | Self-service machine (Poczta
                                                 Polska)</small>
                                             <div class="timeline-subtitle mt-3 mb-0 text-muted">
-                                                Key responsibilities:
                                                 <ul>
                                                     <li>Developed self-service machine software for Poczta Polska (Java
                                                         backend, JavaFX frontend)
                                                     </li>
                                                 </ul>
                                             </div>
+                                            <div class="tech-tags"><span>Java</span><span>JavaFX</span></div>
                                         </div>
                                     </a>
                                 </div>
@@ -764,19 +750,19 @@
                         <div class="row">
                             <div class="col-lg-6 col-md-6 col-sm-6 order-sm-1 order-2">
                                 <div data-aos="fade-up" data-aos-duration="1000">
-                                    <a href="https://www.linkedin.com/company/luckyit/" target="_blank">
+                                    <a href="https://www.linkedin.com/company/luckyit/" target="_blank" rel="noopener">
                                         <div class="event event-description-left rounded p-4 border float-left text-left">
                                             <h5 class="title mb-0 text-capitalize">Java Software Developer</h5>
                                             <small class="company">LuckyIT | Driver's licence exam preparation
                                                 application</small>
                                             <div class="timeline-subtitle mt-3 mb-0 text-muted">
-                                                Key responsibilities:
                                                 <ul>
                                                     <li>Built a Java desktop application for driver's licence exam
                                                         preparation (categories A, B, C)
                                                     </li>
                                                 </ul>
                                             </div>
+                                            <div class="tech-tags"><span>Java</span></div>
                                         </div>
                                     </a>
                                 </div>
@@ -789,6 +775,11 @@
                         </div>
                     </div>
 
+                    </div>
+                </div>
+                <div class="text-center mt-4 pt-2">
+                    <button type="button" class="btn btn-outline-primary rounded earlier-toggle" id="earlier-toggle"
+                            aria-expanded="false" aria-controls="earlier-positions" hidden>Show earlier positions</button>
                 </div>
             </div>
         </div>
@@ -798,8 +789,8 @@
 <section class="cta-full section border-top" id="expertise">
     <div class="container">
         <div class="row">
-            <div class="col-lg-7 col-md-12 col-sm-12 offset-lg-5 offset-md-0 offset-sm-0">
-                <div class="cta-full-img-box">
+            <div class="col-12">
+                <div>
                     <div class="row justify-content-center">
                         <div class="col-12 text-center">
                             <div data-aos="zoom-in" data-aos-duration="800">
@@ -816,16 +807,13 @@
             </div>
         </div>
         <div class="row">
-            <div class="col-lg-5 col-md-12 col-sm-12 align-self-center text-center">
-                <img src="images/png/expertise.png" class="expertise-img" alt="Java expert">
-            </div>
-            <div class="col-lg-7 col-md-12 col-sm-12">
+            <div class="col-lg-10 offset-lg-1">
                 <div class="row align-items-center">
                     <div class="col-lg-3 col-md-4 col-12">
                         <ul class="nav nav-pills flex-column px-0" id="pills-tab" role="tablist">
                             <li class="nav-item mt-4 pt-2">
                                 <a class="nav-link rounded active" id="pills-cloud-tab" data-toggle="pill"
-                                   href="#pills-cloud" role="tab" aria-controls="pills-cloud" aria-selected="false">
+                                   href="#pills-cloud" role="tab" aria-controls="pills-cloud" aria-selected="true">
                                     <div class="skill-container text-center pt-1 pb-1">
                                         <h6 class="title mb-0">JVM Languages</h6>
                                     </div>
@@ -898,7 +886,7 @@
                             </div>
 
                             <div class="tab-pane fade" id="pills-frameworks" role="tabpanel"
-                                 aria-labelledby="pills-apps-tab">
+                                 aria-labelledby="pills-frameworks-tab">
                                 <div class="progress-box mt-4 pt-2">
                                     <h6 class="font-weight-normal">Spring Boot</h6>
                                     <div class="progress">
@@ -1018,7 +1006,6 @@
                     </div>
                     <div class="content mt-4">
                         <h5 class="title text-uppercase">Phone</h5>
-                        <p class="text-muted">Company phone number</p>
                         <span class="ph" data-ph="173 877 388 84+"></span>
                     </div>
                 </div>
@@ -1031,7 +1018,6 @@
                     </div>
                     <div class="content mt-4">
                         <h5 class="title text-uppercase">Email</h5>
-                        <p class="text-muted">Company email address</p>
                         <span class="post" data-email-user="esuoh.erawtfos.md" data-email-website="moc.liamg"></span>
                     </div>
                 </div>
@@ -1055,36 +1041,37 @@
         <div class="row justify-content-center pt-5 mt-3 pb-5 mb-3">
             <div class="col-lg-12">
                 <div class="custom-form mb-sm-30">
-                    <div id="message"></div>
-                    <form method="post" action="php/contact.php" name="contact-form" id="contact-form">
+                    <div id="message" role="status"></div>
+                    <form method="post" action="php/contact.php" name="contact-form" id="contact-form"
+                          data-recaptcha-key="6LfYdDsuAAAAAA2yV-7mlY7mf1MW3ONwopZYL3Cs">
                         <div class="row">
                             <div class="col-lg-6">
                                 <div class="row">
                                     <div class="col-lg-12 col-md-6">
                                         <div class="form-group">
                                             <input name="name" id="name" type="text" class="form-control border rounded"
-                                                   title="Name" placeholder="Name" maxlength="50">
+                                                   title="Name" aria-label="Name" placeholder="Name" maxlength="50">
                                         </div>
                                     </div>
                                     <div class="col-lg-12 col-md-6">
                                         <div class="form-group">
                                             <input name="email" id="email" type="email"
-                                                   class="form-control border rounded" title="Email"
-                                                   placeholder="Email" maxlength="50">
+                                                   class="form-control border rounded" title="Email" aria-label="Email"
+                                                   placeholder="Email" maxlength="100">
                                         </div>
                                     </div>
                                     <div class="col-lg-12">
                                         <div class="form-group">
                                             <input name="mail-subject" id="mail-subject" type="text"
                                                    class="form-control border rounded"
-                                                   title="Subject" placeholder="Subject" maxlength="70">
+                                                   title="Subject" aria-label="Subject" placeholder="Subject" maxlength="70">
                                         </div>
                                     </div>
                                     <div class="col-lg-12 col-md-6 lastname">
                                         <div class="form-group">
-                                            <input name="lastname" id="lastname" type="text"
+                                            <input name="hp_field" id="hp_field" type="text"
                                                    class="form-control border rounded"
-                                                   title="Last name" placeholder="Last name" maxlength="50">
+                                                   title="Leave empty" aria-label="Leave empty" tabindex="-1" autocomplete="off">
                                         </div>
                                     </div>
                                 </div>
@@ -1092,10 +1079,14 @@
                             <div class="col-lg-6">
                                 <div class="form-group">
                                     <textarea name="comments" id="comments" rows="4" class="form-control border rounded"
-                                              title="Message" placeholder="Message" maxlength="1000"></textarea>
+                                              title="Message" aria-label="Message" placeholder="Message" maxlength="1000"></textarea>
                                 </div>
                             </div>
                         </div>
+                        <p class="text-muted form-note">The data you enter is used only to answer your message. This form is
+                            protected by reCAPTCHA; the Google
+                            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a> and
+                            <a href="https://policies.google.com/terms" target="_blank" rel="noopener">Terms of Service</a> apply.</p>
                         <div class="row">
                             <div class="col-sm-12 text-right">
                                 <input type="submit" id="submit" name="send" class="submitBnt btn btn-primary"
@@ -1119,27 +1110,27 @@
                     14+ years of experience in Java ecosystem and microservices.</p>
                 <ul class="list-unstyled mb-0 mt-4 social-icon">
                     <li class="list-inline-item">
-                        <a href="https://www.linkedin.com/in/michalskidaniel/" target="_blank"><i
+                        <a href="https://www.linkedin.com/in/michalskidaniel/" target="_blank" rel="noopener" aria-label="LinkedIn"><i
                                 class="mdi mdi-linkedin"></i></a>
                     </li>
                     <li class="list-inline-item">
-                        <a href="https://github.com/DanielMichalski" target="_blank"><i
+                        <a href="https://github.com/DanielMichalski" target="_blank" rel="noopener" aria-label="GitHub"><i
                                 class="mdi mdi-github-box"></i></a>
                     </li>
                     <li class="list-inline-item">
-                        <a href="https://strava.com/athletes/15343224" target="_blank"><i
+                        <a href="https://strava.com/athletes/15343224" target="_blank" rel="noopener" aria-label="Strava"><i
                                 class="mdi mdi-strava"></i></a>
                     </li>
                     <li class="list-inline-item">
-                        <a href="https://twitter.com/d__michalski" target="_blank"><i
+                        <a href="https://twitter.com/d__michalski" target="_blank" rel="noopener" aria-label="Twitter"><i
                                 class="mdi mdi-twitter"></i></a>
                     </li>
                     <li class="list-inline-item">
-                        <a href="https://stackoverflow.com/u/3041542" target="_blank"><i
+                        <a href="https://stackoverflow.com/u/3041542" target="_blank" rel="noopener" aria-label="Stack Overflow"><i
                                 class="mdi mdi-stack-overflow"></i></a>
                     </li>
                     <li class="list-inline-item">
-                        <a href="https://youtu.be/M0Y0T-s_mbQ" target="_blank"><i
+                        <a href="https://youtu.be/M0Y0T-s_mbQ" target="_blank" rel="noopener" aria-label="YouTube"><i
                                 class="mdi mdi-youtube"></i></a>
                     </li>
                 </ul>
@@ -1150,40 +1141,44 @@
 
 <footer class="footer footer-bar bg-dark">
     <div class="container text-foot text-center">
-        <p class="mb-0">© 2026 Daniel Michalski</p>
+        <p class="mb-0">© 2026 Daniel Michalski ·
+            <button type="button" class="cookie-settings" id="cookie-settings">Cookie settings</button></p>
     </div>
 </footer>
 
-<a href="#" class="back-to-top rounded text-center" id="back-to-top">
+<a href="#" class="back-to-top rounded text-center" id="back-to-top" aria-label="Back to top">
     <i class="mdi mdi-chevron-up d-block"> </i>
 </a>
+
+<section class="consent rounded shadow" id="consent" aria-label="Cookie consent" hidden>
+    <p>Google Analytics cookies are used only if you accept them.</p>
+    <div>
+        <button type="button" class="btn btn-outline-primary rounded mr-2" data-consent="denied">Decline</button>
+        <button type="button" class="btn btn-outline-primary rounded" data-consent="granted">Accept</button>
+    </div>
+</section>
 
 <!-- JavaScript -->
 <script src="js/jquery/jquery-3.5.1.min.js"></script>
 <script src="js/bootstrap/bootstrap.bundle.min.js"></script>
 <script src="js/jquery/jquery.easing.min.js"></script>
 <script src="js/scrollspy/scrollspy.min.js"></script>
-<script src="js/slider/owl.carousel.min.js"></script>
 <script src="js/magnific-popup/jquery.magnific-popup.min.js"></script>
-<script src="js/magnific-popup/isotope.min.js"></script>
-<script src="js/magnific-popup/portfolio-filter.js"></script>
 <script src="js/magnific-popup/jquery.magnific-popup.init.js"></script>
-<script src="js/contact/contact.js"></script>
+<script src="js/consent/consent.js?v=3"></script>
+<script src="js/contact/contact.js?v=2"></script>
 <script src="js/counter/counter.init.js"></script>
-<script src="js/typed/typed.min.js"></script>
-<script src="js/typed/typed.init.js"></script>
 <script src="js/tweenmax-js/jquery-twennmax.js"></script>
 <script src="js/tweenmax-js/TweenMax.min.js"></script>
 <script src="js/tweenmax-js/jquery-twennmax.init.js"></script>
 <script src="js/feather-icon/feather.min.js"></script>
 <script src="js/text-rotate/jquery.simple-text-rotator.js"></script>
 <script src="js/text-rotate/jquery.simple-text-rotator.init.js"></script>
-<script src="js/yt-player/jquery.mb.YTPlayer.min.js"></script>
-<script src="js/yt-player/jquery.mb.YTPlayer.init.js"></script>
-<script src="js/switcher/switcher.js"></script>
+<script src="js/yt-player/jquery.mb.YTPlayer.min.js?v=2"></script>
+<script src="js/yt-player/jquery.mb.YTPlayer.init.js?v=6"></script>
 <script src="js/particles/particles.js"></script>
 <script src="js/particles/particles.init.js"></script>
-<script src="js/app/app.js"></script>
+<script src="js/app/app.js?v=6"></script>
 <script src="js/animate-on-scroll/aos.min.js"></script>
 <script src="js/animate-on-scroll/aos.init.js"></script>
 </body>

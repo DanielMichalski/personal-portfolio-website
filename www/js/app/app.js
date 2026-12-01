@@ -30,8 +30,30 @@
         event.preventDefault();
     });
     
+    // Close the mobile menu once a section has been chosen
+    $('#navbarCollapse a[href^="#"]').on('click', function () {
+        $('#navbarCollapse').collapse('hide');
+    });
+
+    // Earlier positions are folded away until asked for. Without JavaScript they stay visible.
+    // This must run before the scrollspy, which measures section positions only once.
+    var $earlier = $('#earlier-positions').prop('hidden', true);
+
     // Scrollspy
-    $(".navbar-nav").scrollspy({ offset: 70 });
+    function startScrollspy() {
+        $(window).off('scroll.scrollspy');
+        $(".navbar-nav").scrollspy({ offset: 70 });
+    }
+    startScrollspy();
+
+    $('#earlier-toggle').prop('hidden', false).on('click', function () {
+        var show = $earlier.prop('hidden');
+        $earlier.prop('hidden', !show);
+        $(this).attr('aria-expanded', String(show)).text(show ? 'Hide earlier positions' : 'Show earlier positions');
+        // the page height has changed: measure the sections and the animated elements again
+        startScrollspy();
+        AOS.refresh();
+    });
     
     // Magnific Popup
     $('.mfp-image').magnificPopup({
@@ -43,15 +65,6 @@
             navigateByImgClick: true,
             preload: [0, 1]
         }
-    });
-
-    //Owl Carousel
-    $("#clients-testi").owlCarousel({
-        autoPlay: 3000,
-        items: 2,
-        itemsDesktop : [1024,2],
-        itemsDesktopSmall : [900,2],
-        itemsTablet: [600,1],
     });
 
     // BACK TO TOP
