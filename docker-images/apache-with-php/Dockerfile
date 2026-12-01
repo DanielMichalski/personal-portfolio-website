@@ -1,12 +1,9 @@
-FROM php:8.0.3-apache
-
-LABEL maintainer="michalskidaniel2@gmail.com"
+FROM php:8.4-apache
 
 RUN apt-get update &&\
-    apt-get install --no-install-recommends --assume-yes --quiet ca-certificates curl git &&\
+    apt-get install --no-install-recommends --assume-yes --quiet msmtp &&\
     rm -rf /var/lib/apt/lists/*
-RUN curl -Lsf 'https://storage.googleapis.com/golang/go1.8.3.linux-amd64.tar.gz' | tar -C '/usr/local' -xvzf -
-ENV PATH /usr/local/go/bin:$PATH
-RUN go get github.com/mailhog/mhsendmail
-RUN cp /root/go/bin/mhsendmail /usr/bin/mhsendmail
-RUN echo 'sendmail_path = /usr/bin/mhsendmail --smtp-addr mailhog:1025' > /usr/local/etc/php/php.ini
+RUN a2enmod rewrite headers expires deflate
+
+# All local mail goes to Mailpit
+RUN echo 'sendmail_path = "/usr/bin/msmtp --host=mailpit --port=1025 --from=noreply@localhost -t"' > /usr/local/etc/php/conf.d/mail.ini

@@ -1,61 +1,74 @@
-function sendEmail(action, token) {
-    $.post(action, {
-            name: $('#name').val(),
-            lastname: $('#lastname').val(),
-            email: $('#email').val(),
-            subject: $('#mail-subject').val(),
-            comments: $('#comments').val(),
-            token: token,
-        },
-        function (data) {
-            document.getElementById('message').innerHTML = data;
-            $('#message').slideDown('slow');
-            $('#cform img.contact-loader').fadeOut('slow', function () {
-                $(this).remove()
+// reCAPTCHA is loaded only when the visitor starts using the form.
+(function ($) {
+    'use strict';
+
+    const $form = $('#contact-form');
+    const $message = $('#message');
+    const $submit = $('#submit');
+    const siteKey = $form.data('recaptcha-key');
+    let recaptcha = null;
+
+    function loadRecaptcha() {
+        if (!recaptcha) {
+            recaptcha = new Promise((resolve, reject) => {
+                const script = document.createElement('script');
+                script.src = 'https://www.google.com/recaptcha/api.js?render=' + siteKey;
+                script.onload = () => window.grecaptcha.ready(resolve);
+                script.onerror = () => {
+                    script.remove();
+                    recaptcha = null; // allow another attempt
+                    reject(new Error('Could not load reCAPTCHA'));
+                };
+                document.head.appendChild(script);
             });
-            $('#submit').removeAttr('disabled');
-            if (data.match('success') != null) $('#cform').slideUp('slow');
         }
-    );
-}
+        return recaptcha;
+    }
 
-$('#contact-form').submit(function () {
-    var action = $(this).attr('action');
+    // Server text is inserted with .text(), never as HTML.
+    function showResult(ok, text) {
+        $message.hide().empty();
+        if (ok) {
+            $('<div id="success_page">')
+                .append($('<h3>').text('Email Sent Successfully.'), $('<p>').text(text))
+                .appendTo($message);
+        } else {
+            $('<div class="error_message">').text(text).appendTo($message);
+        }
+        $message.slideDown('slow');
+    }
 
-    $("#message").slideUp(750, function () {
-        $('#message').hide();
+    $form.on('focusin', () => loadRecaptcha().catch(() => {}));
 
-        $('#submit')
-            .before('')
-            .attr('disabled', 'disabled');
+    $form.on('submit', async (event) => {
+        event.preventDefault();
+        $submit.prop('disabled', true);
+        $message.slideUp(750);
 
-        grecaptcha.ready(function () {
-            grecaptcha.execute('6LeNf1IeAAAAAMDOwSr7p2GHWM1XHeTsXXNuQMlZ', {action: 'submit'})
-                .then(function (token) {
-                    sendEmail(action, token);
-                });
-        });
+        try {
+            await loadRecaptcha();
+            const token = await window.grecaptcha.execute(siteKey, {action: 'contact'});
+            const response = await fetch($form.attr('action'), {
+                method: 'POST',
+                body: new URLSearchParams({
+                    name: $('#name').val(),
+                    email: $('#email').val(),
+                    subject: $('#mail-subject').val(),
+                    message: $('#comments').val(),
+                    hp_field: $('#hp_field').val(),
+                    token: token,
+                }),
+            });
+            const result = await response.json();
+            showResult(result.ok, result.message);
+            if (result.ok) {
+                $form[0].reset();
+                $form.slideUp('slow');
+            }
+        } catch (error) {
+            showResult(false, 'Your message could not be sent. Please use email instead.');
+        } finally {
+            $submit.prop('disabled', false);
+        }
     });
-    return false;
-});
-
-// Example starter JavaScript for disabling form submissions if there are invalid fields
-(function () {
-    'use strict'
-
-    window.addEventListener('load', function () {
-        // Fetch all the forms we want to apply custom Bootstrap validation styles to
-        var forms = document.getElementsByClassName('needs-validation')
-
-        // Loop over them and prevent submission
-        Array.prototype.filter.call(forms, function (form) {
-            form.addEventListener('submit', function (event) {
-                if (form.checkValidity() === false) {
-                    event.preventDefault()
-                    event.stopPropagation()
-                }
-                form.classList.add('was-validated')
-            }, false)
-        })
-    }, false)
-}())
+}(jQuery));

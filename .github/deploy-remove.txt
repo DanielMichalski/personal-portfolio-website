@@ -1,0 +1,23 @@
+# Files to delete from the server on deployment, relative to www/.
+# The upload never deletes anything else: add a file here when you remove it from www/.
+# Directories end with a slash and go after their files. They are removed only when empty.
+
+# State file of the previous FTP deploy action
+.ftp-deploy-sync-state.json
+
+css/slick-slider/owl.carousel.min.css
+css/slick-slider/owl.theme.css
+css/slick-slider/owl.transitions.css
+css/slick-slider/
+images/png/expertise.png
+js/magnific-popup/isotope.min.js
+js/magnific-popup/portfolio-filter.js
+js/slider/owl.carousel.min.js
+js/slider/
+js/switcher/switcher.js
+js/switcher/
+js/typed/typed.init.js
+js/typed/typed.min.js
+js/typed/
+php/captcha.php
+php/email-utils.php
