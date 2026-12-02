@@ -23,3 +23,6 @@ js/typed/typed.min.js
 js/typed/
 php/captcha.php
 php/email-utils.php
+css/style.css
+css/style.css.map
+css/magnific/magnific-popup.css

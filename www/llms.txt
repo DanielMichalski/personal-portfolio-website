@@ -1,0 +1,21 @@
+# Daniel Michalski
+
+> Tech Lead and Senior Full-Stack Engineer with 14+ years of experience in the Java ecosystem, specialising in microservices and payment processing. Based in Gdynia, Poland. Leads a squad of 12 on a large-scale Visa project at Cognizant.
+
+## Site
+
+- [Personal website](https://www.danielmichalski.com/): about, work history, services, skills and contact form
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/michalskidaniel/)
+- [GitHub](https://github.com/DanielMichalski)
+- [Stack Overflow](https://stackoverflow.com/u/3041542)
+
+## Expertise
+
+- Technical leadership: leading engineering teams, mentoring, technical interviews
+- Payments and fintech: payment processing for Visa, insurance platforms
+- Backend: Java, Kotlin, Spring Boot, microservices, Apache Kafka, Docker, Kubernetes
+- Frontend: Angular, React, TypeScript
+- AI-assisted engineering: Claude Code, MCP, sub-agents

@@ -1,4 +1,9 @@
 /* Adjustments on top of the theme in style.css: first screen, readability, cookie consent and contact form. */
+
+/* Headings follow a logical outline (h1, h2, h3, h4). These classes keep the sizes the theme gives to h4, h5 and h6. */
+.as-h4 { font-size: 24px !important; }
+.as-h5 { font-size: 18px !important; }
+.as-h6 { font-size: 15px !important; }
 .form-note { font-size: 13px; }
 .form-note a { color: #9a5200; text-decoration: underline !important; }
 
@@ -13,6 +18,7 @@
 #home { min-height: 100vh; min-height: 100svh; padding: 100px 0 90px; }
 #home .bg-over-image { background-color: rgba(20, 22, 32, 0.72) !important; }
 #home .title-heading .sub-title { font-size: 20px !important; }
+#home .title-heading img { width: auto; }
 
 /* Readability */
 .text-muted { color: #566073 !important; }
@@ -62,3 +68,16 @@
 .tech-tags { display: flex; flex-wrap: wrap; margin-top: 12px; }
 .tech-tags span { margin: 0 6px 6px 0; padding: 2px 10px; border: 1px solid #ced4da; border-radius: 20px; color: #3c4858; font-size: 12px; }
 .earlier-toggle { border: 1px solid #f89d36 !important; }
+
+/* Backgrounds and skill bar widths, moved here from inline styles */
+#home { background-image: url(../images/jpg/video.jpg); }
+.strengths-bg { background: url(../images/jpg/bg-counter.jpg) center center; }
+.progress-bar.bar-50 { width: 50%; }
+.progress-bar.bar-60 { width: 60%; }
+.progress-bar.bar-65 { width: 65%; }
+.progress-bar.bar-70 { width: 70%; }
+.progress-bar.bar-75 { width: 75%; }
+.progress-bar.bar-80 { width: 80%; }
+.progress-bar.bar-85 { width: 85%; }
+.progress-bar.bar-90 { width: 90%; }
+.progress-bar.bar-100 { width: 100%; }

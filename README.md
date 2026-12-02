@@ -10,9 +10,11 @@ and a few animation libraries, with a small PHP endpoint for the contact form. T
 | Path | Content |
 |------|---------|
 | `www/index.html` | The whole page |
-| `www/scss/`, `www/css/style.css` | Theme sources and the compiled stylesheet |
+| `www/scss/`, `css-src/` | Theme sources and the readable compiled stylesheets |
+| `www/css/*.min.css` | Minified copies of `css-src/`, built with `python3 tools/minify_css.py` (CI checks they are current) |
 | `www/css/fixes.css` | Cookie consent and form additions |
 | `www/js/` | Libraries and their setup; `consent/` and `contact/` are the site's own scripts |
+| `www/fonts/poppins/` | Poppins (SIL Open Font License), served from this site so that no data goes to Google Fonts |
 | `www/php/` | Contact form (reCAPTCHA v3 and `mail()`) |
 | `www/.htaccess` | Redirects, security headers, caching |
 | `tests/` | Contact form tests |

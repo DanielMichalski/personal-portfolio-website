@@ -18,6 +18,8 @@ jobs:
         run: find www tests .github/scripts -name '*.php' -print0 | xargs -0 -n1 php -l
       - name: Test contact form
         run: php tests/contact_test.php
+      - name: Check minified CSS is current
+        run: python3 tools/minify_css.py --check
 
   deploy:
     needs: test

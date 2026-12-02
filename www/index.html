@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
 
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Daniel Michalski | Senior Full-Stack Engineer | Tech Lead | Personal Website</title>
+    <title>Daniel Michalski | Senior Full-Stack Engineer &amp; Tech Lead</title>
     <meta name="description"
-          content="Senior Full-Stack Engineer and Tech Lead with 14+ years of experience in Java ecosystem, microservices architecture and payment processing systems. Currently leading a squad of 12 on a large-scale Visa project at Cognizant.">
+          content="Senior Full-Stack Engineer and Tech Lead with 14+ years in Java, microservices and payment systems. Leading a squad of 12 on a Visa project at Cognizant.">
     <meta name=viewport content="width=device-width, initial-scale=1">
     <meta name="keywords"
           content="daniel michalski, daniel, michalski, senior full-stack engineer, tech lead, squad lead, java developer, microservices, spring boot, kafka, docker, kubernetes, angular, react, gdynia, cognizant, visa, payment processing">
@@ -51,15 +51,18 @@
     <!-- Bootstrap -->
     <link href="css/bootstrap/bootstrap.min.css" rel="stylesheet" type="text/css">
     <!-- Magnific -->
-    <link href="css/magnific/magnific-popup.css" rel="stylesheet" type="text/css">
+    <link href="css/magnific/magnific-popup.min.css" rel="stylesheet" type="text/css">
     <!-- Icon -->
     <link href="css/icon/materialdesignicons.min.css" rel="stylesheet" type="text/css">
     <!-- Animate on scroll -->
     <link rel="stylesheet" href="css/animate-on-scroll/aos.css">
+    <!-- Poppins is served from this site (see @font-face in css/style.min.css) -->
+    <link rel="preload" href="fonts/poppins/poppins-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/poppins/poppins-600-latin.woff2" as="font" type="font/woff2" crossorigin>
     <!-- Custom Css -->
-    <link href="css/style.css" rel="stylesheet" type="text/css" id="theme-opt">
+    <link href="css/style.min.css?v=2" rel="stylesheet" type="text/css" id="theme-opt">
     <link href="css/colors/default.css" rel="stylesheet" id="color-opt">
-    <link href="css/fixes.css?v=9" rel="stylesheet">
+    <link href="css/fixes.css?v=11" rel="stylesheet">
 </head>
 
 <body>
@@ -103,7 +106,7 @@
     </div>
 </nav>
 
-<section class="bg-home d-flex align-items-center w-100" style="background-image:url('images/jpg/video.jpg')" id="home">
+<section class="bg-home d-flex align-items-center w-100" id="home">
     <div class="bg-overlay bg-over-image"></div>
     <a id="video" class="player"
        data-property='{"videoURL": "https://www.youtube.com/watch?v=m5wisWO8TSA", "containment": "#home",
@@ -118,7 +121,7 @@
                          data-aos-mirror="true"
                          data-aos-once="false"
                          data-aos-anchor-placement="top-bottom" data-aos-offset="0">
-                        <img src="images/jpg/daniel-michalski.jpg" class="img-fluid rounded-circle"
+                        <img src="images/jpg/daniel-michalski.jpg" width="200" height="200" class="img-fluid rounded-circle"
                              alt="Daniel Michalski profile photo">
                     </div>
                     <div data-aos="fade-up" data-aos-duration="600" data-aos-delay="100" data-aos-mirror="true"
@@ -127,9 +130,9 @@
                     </div>
                     <div data-aos="fade-up" data-aos-duration="600" data-aos-delay="200" data-aos-mirror="true"
                          data-aos-once="false" data-aos-anchor-placement="top-bottom" data-aos-offset="0">
-                        <h6 class="sub-title text-light">I am a <span
+                        <h2 class="as-h6 sub-title text-light">I am a <span
                                 class="simple-text-rotate text-primary">Tech Lead,Senior Full-Stack Engineer</span>
-                        </h6>
+                        </h2>
                     </div>
                     <div data-aos="fade" data-aos-duration="600" data-aos-delay="300" data-aos-mirror="true"
                          data-aos-once="false" data-aos-anchor-placement="top-bottom" data-aos-offset="0">
@@ -153,7 +156,7 @@
         <div class="row align-items-center">
             <div class="col-lg-5 col-md-5">
                 <div class="about-hero">
-                    <img src="images/png/daniel-michalski-transparent.png"
+                    <img src="images/png/daniel-michalski-transparent.png" width="500" height="500"
                          class="img-fluid mx-auto d-block about-tween position-relative hero"
                          alt="Daniel Michalski transparent profile photo">
                 </div>
@@ -161,15 +164,15 @@
 
             <div class="col-lg-7 col-md-7 mt-4 pt-2 mt-sm-0 pt-sm-0">
                 <div class="section-title mb-0 ml-lg-5 ml-md-3">
-                    <h4 class="title text-primary mb-3">Daniel Michalski</h4>
-                    <h6 class="designation mb-3"><span class="text-primary">Tech Lead · Senior Full-Stack Engineer</span></h6>
+                    <h2 class="as-h4 title text-primary mb-3">Daniel Michalski</h2>
+                    <h3 class="as-h6 designation mb-3"><span class="text-primary">Tech Lead · Senior Full-Stack Engineer</span></h3>
                     <p class="text-muted">I'm a Tech Lead and Senior Full-Stack Engineer with 14+ years of
                         experience in the Java ecosystem, specialising in microservices and payment processing. I
                         currently lead a squad of 12 on a large-scale Visa project at Cognizant.</p>
                     <p class="text-muted">I stay hands-on with architecture design, code reviews, API specifications
                         and mentoring across fintech and insurance. I'm also pioneering agentic AI workflows (Claude
                         Code, MCP, sub-agents) across engineering teams. I hold a Master of Science in Engineering.</p>
-                    <img src="images/jpg/sign.jpg" height="27" alt="Sign">
+                    <img src="images/jpg/sign.jpg" width="90" height="27" alt="Sign">
                     <div class="mt-4">
                         <a href="https://www.linkedin.com/in/michalskidaniel/" class="btn btn-primary mouse-down">View
                             LinkedIn</a>
@@ -180,8 +183,7 @@
     </div>
 
     <div class="container-fluid mt-100 mt-60">
-        <div class="rounded position-relative overflow-hidden py-md-5 py-4"
-             style="background: url('images/jpg/bg-counter.jpg') center center;">
+        <div class="strengths-bg rounded position-relative overflow-hidden py-md-5 py-4">
             <div class="bg-overlay"></div>
             <div class="container">
                 <div class="row">
@@ -189,7 +191,7 @@
                         <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="0">
                             <div class="rounded py-3 text-center">
                                 <i data-feather="users" class="fea icon-md text-primary"></i>
-                                <h5 class="strength-title text-white mt-3 mb-2">Technical Leadership</h5>
+                                <h3 class="as-h5 strength-title text-white mt-3 mb-2">Technical Leadership</h3>
                                 <p class="strength-note mb-0">Squad of 12, mentoring, interviews</p>
                             </div>
                         </div>
@@ -199,7 +201,7 @@
                         <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="100">
                             <div class="rounded py-3 text-center">
                                 <i data-feather="credit-card" class="fea icon-md text-primary"></i>
-                                <h5 class="strength-title text-white mt-3 mb-2">Payment Systems</h5>
+                                <h3 class="as-h5 strength-title text-white mt-3 mb-2">Payment Systems</h3>
                                 <p class="strength-note mb-0">Visa platform at Cognizant</p>
                             </div>
                         </div>
@@ -209,7 +211,7 @@
                         <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="200">
                             <div class="rounded py-3 text-center">
                                 <i data-feather="server" class="fea icon-md text-primary"></i>
-                                <h5 class="strength-title text-white mt-3 mb-2">Microservices</h5>
+                                <h3 class="as-h5 strength-title text-white mt-3 mb-2">Microservices</h3>
                                 <p class="strength-note mb-0">Java, Kotlin, Spring Boot, Kafka</p>
                             </div>
                         </div>
@@ -219,7 +221,7 @@
                         <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="300">
                             <div class="rounded py-3 text-center">
                                 <i data-feather="cpu" class="fea icon-md text-primary"></i>
-                                <h5 class="strength-title text-white mt-3 mb-2">AI-Assisted Engineering</h5>
+                                <h3 class="as-h5 strength-title text-white mt-3 mb-2">AI-Assisted Engineering</h3>
                                 <p class="strength-note mb-0">Claude Code, MCP, sub-agents</p>
                             </div>
                         </div>
@@ -235,7 +237,7 @@
         <div class="row justify-content-center">
             <div class="col-12 text-center">
                 <div class="section-title">
-                    <h4 class="title title-line text-uppercase mb-4 pb-4">Work Participation</h4>
+                    <h2 class="title title-line text-uppercase mb-4 pb-4">Work Experience</h2>
                     <p class="text-muted mx-auto para-desc mb-0">
                         I have been working on the design and development of a broad spectrum of projects.
                     </p>
@@ -260,7 +262,7 @@
                                 <div data-aos="fade-up" data-aos-duration="1000">
                                     <a href="https://www.cognizant.com" target="_blank" rel="noopener">
                                         <div class="event event-description-right rounded p-4 border float-left text-left">
-                                            <h5 class="title mb-0 text-capitalize">Squad Lead</h5>
+                                            <h3 class="as-h5 title mb-0 text-capitalize">Squad Lead</h3>
                                             <small class="company">Cognizant | European Payment Gateways (Visa)</small>
                                             <div class="timeline-subtitle mt-3 mb-0 text-muted">
                                                 <ul>
@@ -284,7 +286,7 @@
                                 <div data-aos="fade-up" data-aos-duration="1000">
                                     <a href="https://www.cognizant.com" target="_blank" rel="noopener">
                                         <div class="event event-description-left rounded p-4 border float-left text-left">
-                                            <h5 class="title mb-0 text-capitalize">Technical and Team Lead</h5>
+                                            <h3 class="as-h5 title mb-0 text-capitalize">Technical and Team Lead</h3>
                                             <small class="company">Cognizant | European Payment Gateways (Visa)</small>
                                             <div class="timeline-subtitle mt-3 mb-0 text-muted">
                                                 <ul>
@@ -317,7 +319,7 @@
                                 <div data-aos="fade-up" data-aos-duration="1000">
                                     <a href="https://www.cognizant.com" target="_blank" rel="noopener">
                                         <div class="event event-description-right rounded p-4 border float-left text-left">
-                                            <h5 class="title mb-0 text-capitalize">Senior Full-Stack Developer</h5>
+                                            <h3 class="as-h5 title mb-0 text-capitalize">Senior Full-Stack Developer</h3>
                                             <small class="company">Devbridge, a Cognizant company | Web platform for
                                                 financial reporting and SEC filing</small>
                                             <div class="timeline-subtitle mt-3 mb-0 text-muted">
@@ -343,7 +345,7 @@
                                 <div data-aos="fade-up" data-aos-duration="1000">
                                     <a href="https://www.marviq.com" target="_blank" rel="noopener">
                                         <div class="event event-description-left rounded p-4 border float-left text-left">
-                                            <h5 class="title mb-0 text-capitalize">Technical Lead</h5>
+                                            <h3 class="as-h5 title mb-0 text-capitalize">Technical Lead</h3>
                                             <small class="company">Marviq | Web and Mobile platform for frontline
                                                 workers</small>
                                             <div class="timeline-subtitle mt-3 mb-0 text-muted">
@@ -381,7 +383,7 @@
                                 <div data-aos="fade-up" data-aos-duration="1000">
                                     <a href="https://apreel.com/" target="_blank" rel="noopener">
                                         <div class="event event-description-right rounded p-4 border float-left text-left">
-                                            <h5 class="title mb-0 text-capitalize">Senior Full-Stack Developer</h5>
+                                            <h3 class="as-h5 title mb-0 text-capitalize">Senior Full-Stack Developer</h3>
                                             <small class="company">Apreel | Insurance platforms - Aviva (UK), Warta
                                                 (PL)</small>
                                             <div class="timeline-subtitle mt-3 mb-0 text-muted">
@@ -412,7 +414,7 @@
                                 <div data-aos="fade-up" data-aos-duration="1000">
                                     <a href="https://asseco.com/" target="_blank" rel="noopener">
                                         <div class="event event-description-left rounded p-4 border float-left text-left">
-                                            <h5 class="title mb-0 text-capitalize">Full-Stack Developer</h5>
+                                            <h3 class="as-h5 title mb-0 text-capitalize">Full-Stack Developer</h3>
                                             <small class="company">Infovide-Matrix | Web platform SLS (Gothaer)</small>
                                             <div class="timeline-subtitle mt-3 mb-0 text-muted">
                                                 <ul>
@@ -445,7 +447,7 @@
                                 <div data-aos="fade-up" data-aos-duration="1000">
                                     <a href="https://www.comp.com.pl/" target="_blank" rel="noopener">
                                         <div class="event event-description-right rounded p-4 border float-left text-left">
-                                            <h5 class="title mb-0 text-capitalize">Java Software Developer</h5>
+                                            <h3 class="as-h5 title mb-0 text-capitalize">Java Software Developer</h3>
                                             <small class="company">COMP CI | Self-service machine (Poczta
                                                 Polska)</small>
                                             <div class="timeline-subtitle mt-3 mb-0 text-muted">
@@ -469,7 +471,7 @@
                                 <div data-aos="fade-up" data-aos-duration="1000">
                                     <a href="https://www.linkedin.com/company/luckyit/" target="_blank" rel="noopener">
                                         <div class="event event-description-left rounded p-4 border float-left text-left">
-                                            <h5 class="title mb-0 text-capitalize">Java Software Developer</h5>
+                                            <h3 class="as-h5 title mb-0 text-capitalize">Java Software Developer</h3>
                                             <small class="company">LuckyIT | Driver's licence exam preparation
                                                 application</small>
                                             <div class="timeline-subtitle mt-3 mb-0 text-muted">
@@ -508,7 +510,7 @@
         <div class="row justify-content-center">
             <div class="col-12 text-center">
                 <div class="section-title">
-                    <h4 class="title title-line text-uppercase mb-4 pb-4">What I Bring</h4>
+                    <h2 class="title title-line text-uppercase mb-4 pb-4">What I Bring</h2>
                     <p class="text-muted mx-auto para-desc mb-0">Backend depth, full-stack range and hands-on
                         technical leadership.</p>
                 </div>
@@ -523,7 +525,7 @@
                             <i data-feather="users" class="fea icon-md"></i>
                         </div>
                         <div class="content mt-4">
-                            <h5 class="title">Technical Leadership</h5>
+                            <h3 class="as-h5 title">Technical Leadership</h3>
                             <p class="text-muted mt-3 mb-0">
                                 Leading engineering teams, mentoring developers, running technical interviews and driving
                                 architectural decisions.
@@ -543,7 +545,7 @@
                             <i data-feather="credit-card" class="fea icon-md"></i>
                         </div>
                         <div class="content mt-4">
-                            <h5 class="title">Payments &amp; Fintech</h5>
+                            <h3 class="as-h5 title">Payments &amp; Fintech</h3>
                             <p class="text-muted mt-3 mb-0">
                                 Enterprise payment processing for Visa, plus financial reporting and insurance platforms.
                             </p>
@@ -562,7 +564,7 @@
                             <i data-feather="server" class="fea icon-md"></i>
                         </div>
                         <div class="content mt-4">
-                            <h5 class="title">Backend Engineering</h5>
+                            <h3 class="as-h5 title">Backend Engineering</h3>
                             <p class="text-muted mt-3 mb-0">
                                 Java and Kotlin with Spring Boot, microservices architecture and Apache Kafka.
                             </p>
@@ -581,7 +583,7 @@
                             <i data-feather="git-branch" class="fea icon-md"></i>
                         </div>
                         <div class="content mt-4">
-                            <h5 class="title">Architecture &amp; API Design</h5>
+                            <h3 class="as-h5 title">Architecture &amp; API Design</h3>
                             <p class="text-muted mt-3 mb-0">
                                 Service architecture, API specifications and database schemas.
                             </p>
@@ -600,7 +602,7 @@
                             <i data-feather="code" class="fea icon-md"></i>
                         </div>
                         <div class="content mt-4">
-                            <h5 class="title">Frontend</h5>
+                            <h3 class="as-h5 title">Frontend</h3>
                             <p class="text-muted mt-3 mb-0">
                                 Angular and React with TypeScript, building responsive web interfaces.
                             </p>
@@ -619,7 +621,7 @@
                             <i data-feather="cpu" class="fea icon-md"></i>
                         </div>
                         <div class="content mt-4">
-                            <h5 class="title">AI-Assisted Engineering</h5>
+                            <h3 class="as-h5 title">AI-Assisted Engineering</h3>
                             <p class="text-muted mt-3 mb-0">
                                 Agentic workflows with Claude Code, MCP and sub-agents.
                             </p>
@@ -643,7 +645,7 @@
                         <div class="col-12 text-center">
                             <div data-aos="zoom-in" data-aos-duration="800">
                                 <div class="section-title">
-                                    <h4 class="title title-line text-uppercase mb-4 pb-4">Work Expertise</h4>
+                                    <h2 class="title title-line text-uppercase mb-4 pb-4">Skills &amp; Technologies</h2>
                                     <p class="text-muted mx-auto para-desc mb-0">Senior Full-Stack Engineer and Tech
                                         Lead specialising in Java ecosystem, microservices architecture and payment
                                         processing systems.</p>
@@ -663,7 +665,7 @@
                                 <a class="nav-link rounded active" id="pills-cloud-tab" data-toggle="pill"
                                    href="#pills-cloud" role="tab" aria-controls="pills-cloud" aria-selected="true">
                                     <div class="skill-container text-center pt-1 pb-1">
-                                        <h6 class="title mb-0">JVM Languages</h6>
+                                        <h3 class="as-h6 title mb-0">JVM Languages</h3>
                                     </div>
                                 </a>
                             </li>
@@ -672,7 +674,7 @@
                                    href="#pills-frameworks" role="tab" aria-controls="pills-frameworks"
                                    aria-selected="false">
                                     <div class="skill-container text-center pt-1 pb-1">
-                                        <h6 class="title mb-0">Backend development</h6>
+                                        <h3 class="as-h6 title mb-0">Backend development</h3>
                                     </div>
                                 </a>
                             </li>
@@ -680,7 +682,7 @@
                                 <a class="nav-link rounded" id="pills-apps-tab" data-toggle="pill"
                                    href="#pills-apps" role="tab" aria-controls="pills-apps" aria-selected="false">
                                     <div class="skill-container text-center pt-1 pb-1">
-                                        <h6 class="title mb-0">Frontend development</h6>
+                                        <h3 class="as-h6 title mb-0">Frontend development</h3>
                                     </div>
                                 </a>
                             </li>
@@ -688,7 +690,7 @@
                                 <a class="nav-link rounded" id="pills-smart-tab" data-toggle="pill"
                                    href="#pills-smart" role="tab" aria-controls="pills-smart" aria-selected="false">
                                     <div class="skill-container text-center pt-1 pb-1">
-                                        <h6 class="title mb-0">Language Skill</h6>
+                                        <h3 class="as-h6 title mb-0">Language Skill</h3>
                                     </div>
                                 </a>
                             </li>
@@ -700,25 +702,25 @@
                             <div class="tab-pane fade show active" id="pills-cloud" role="tabpanel"
                                  aria-labelledby="pills-cloud-tab">
                                 <div class="progress-box mt-4 pt-2">
-                                    <h6 class="font-weight-normal">Java</h6>
+                                    <h4 class="as-h6 font-weight-normal">Java</h4>
                                     <div class="progress">
-                                        <div class="progress-bar position-relative bg-primary" style="width:90%;">
+                                        <div class="progress-bar position-relative bg-primary bar-90">
                                             <div class="progress-value d-block text-dark h6">Expert</div>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="progress-box mt-4 pt-2">
-                                    <h6 class="font-weight-normal">Kotlin</h6>
+                                    <h4 class="as-h6 font-weight-normal">Kotlin</h4>
                                     <div class="progress">
-                                        <div class="progress-bar position-relative bg-primary" style="width:80%;">
+                                        <div class="progress-bar position-relative bg-primary bar-80">
                                             <div class="progress-value d-block text-dark h6">Expert</div>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="progress-box mt-4 pt-2">
-                                    <h6 class="font-weight-normal">Groovy</h6>
+                                    <h4 class="as-h6 font-weight-normal">Groovy</h4>
                                     <div class="progress">
-                                        <div class="progress-bar position-relative bg-primary" style="width:60%;">
+                                        <div class="progress-bar position-relative bg-primary bar-60">
                                             <div class="progress-value d-block text-dark h6">Intermediate</div>
                                         </div>
                                     </div>
@@ -728,41 +730,41 @@
                             <div class="tab-pane fade" id="pills-frameworks" role="tabpanel"
                                  aria-labelledby="pills-frameworks-tab">
                                 <div class="progress-box mt-4 pt-2">
-                                    <h6 class="font-weight-normal">Spring Boot</h6>
+                                    <h4 class="as-h6 font-weight-normal">Spring Boot</h4>
                                     <div class="progress">
-                                        <div class="progress-bar position-relative bg-primary" style="width:85%;">
+                                        <div class="progress-bar position-relative bg-primary bar-85">
                                             <div class="progress-value d-block text-dark h6">Expert</div>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="progress-box mt-4 pt-2">
-                                    <h6 class="font-weight-normal">Hibernate / JPA</h6>
+                                    <h4 class="as-h6 font-weight-normal">Hibernate / JPA</h4>
                                     <div class="progress">
-                                        <div class="progress-bar position-relative bg-primary" style="width:80%;">
+                                        <div class="progress-bar position-relative bg-primary bar-80">
                                             <div class="progress-value d-block text-dark h6">Expert</div>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="progress-box mt-4 pt-2">
-                                    <h6 class="font-weight-normal">Docker / Kubernetes</h6>
+                                    <h4 class="as-h6 font-weight-normal">Docker / Kubernetes</h4>
                                     <div class="progress">
-                                        <div class="progress-bar position-relative bg-primary" style="width:75%;">
+                                        <div class="progress-bar position-relative bg-primary bar-75">
                                             <div class="progress-value d-block text-dark h6">Advanced</div>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="progress-box mt-4 pt-2">
-                                    <h6 class="font-weight-normal">Apache Kafka</h6>
+                                    <h4 class="as-h6 font-weight-normal">Apache Kafka</h4>
                                     <div class="progress">
-                                        <div class="progress-bar position-relative bg-primary" style="width:65%;">
+                                        <div class="progress-bar position-relative bg-primary bar-65">
                                             <div class="progress-value d-block text-dark h6">Advanced</div>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="progress-box mt-4 pt-2">
-                                    <h6 class="font-weight-normal">Node.js</h6>
+                                    <h4 class="as-h6 font-weight-normal">Node.js</h4>
                                     <div class="progress">
-                                        <div class="progress-bar position-relative bg-primary" style="width:50%;">
+                                        <div class="progress-bar position-relative bg-primary bar-50">
                                             <div class="progress-value d-block text-dark h6">Intermediate</div>
                                         </div>
                                     </div>
@@ -772,33 +774,33 @@
                             <div class="tab-pane fade" id="pills-apps" role="tabpanel"
                                  aria-labelledby="pills-apps-tab">
                                 <div class="progress-box mt-4 pt-2">
-                                    <h6 class="font-weight-normal">Angular</h6>
+                                    <h4 class="as-h6 font-weight-normal">Angular</h4>
                                     <div class="progress">
-                                        <div class="progress-bar position-relative bg-primary" style="width:75%;">
+                                        <div class="progress-bar position-relative bg-primary bar-75">
                                             <div class="progress-value d-block text-dark h6">Advanced</div>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="progress-box mt-4 pt-2">
-                                    <h6 class="font-weight-normal">React</h6>
+                                    <h4 class="as-h6 font-weight-normal">React</h4>
                                     <div class="progress">
-                                        <div class="progress-bar position-relative bg-primary" style="width:65%;">
+                                        <div class="progress-bar position-relative bg-primary bar-65">
                                             <div class="progress-value d-block text-dark h6">Advanced</div>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="progress-box mt-4 pt-2">
-                                    <h6 class="font-weight-normal">TypeScript</h6>
+                                    <h4 class="as-h6 font-weight-normal">TypeScript</h4>
                                     <div class="progress">
-                                        <div class="progress-bar position-relative bg-primary" style="width:70%;">
+                                        <div class="progress-bar position-relative bg-primary bar-70">
                                             <div class="progress-value d-block text-dark h6">Advanced</div>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="progress-box mt-4 pt-2">
-                                    <h6 class="font-weight-normal">JavaScript</h6>
+                                    <h4 class="as-h6 font-weight-normal">JavaScript</h4>
                                     <div class="progress">
-                                        <div class="progress-bar position-relative bg-primary" style="width:65%;">
+                                        <div class="progress-bar position-relative bg-primary bar-65">
                                             <div class="progress-value d-block text-dark h6">Advanced</div>
                                         </div>
                                     </div>
@@ -808,17 +810,17 @@
                             <div class="tab-pane fade" id="pills-smart" role="tabpanel"
                                  aria-labelledby="pills-smart-tab">
                                 <div class="progress-box mt-4 pt-2">
-                                    <h6 class="font-weight-normal">Polish</h6>
+                                    <h4 class="as-h6 font-weight-normal">Polish</h4>
                                     <div class="progress">
-                                        <div class="progress-bar position-relative bg-primary" style="width:100%;">
+                                        <div class="progress-bar position-relative bg-primary bar-100">
                                             <div class="progress-value d-block text-dark h6">Native</div>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="progress-box mt-4 pt-2">
-                                    <h6 class="font-weight-normal">English</h6>
+                                    <h4 class="as-h6 font-weight-normal">English</h4>
                                     <div class="progress">
-                                        <div class="progress-bar position-relative bg-primary" style="width:80%;">
+                                        <div class="progress-bar position-relative bg-primary bar-80">
                                             <div class="progress-value d-block text-dark h6">C1</div>
                                         </div>
                                     </div>
@@ -837,7 +839,7 @@
         <div class="row justify-content-center">
             <div class="col-12 text-center">
                 <div class="section-title">
-                    <h4 class="title title-line text-uppercase mb-4 pb-4">Hobbies & Interests</h4>
+                    <h2 class="title title-line text-uppercase mb-4 pb-4">Hobbies & Interests</h2>
                     <p class="text-muted mx-auto para-desc mb-0">I enjoy being physically active
                         and spend a lot of time playing sports and team games.</p>
                 </div>
@@ -854,7 +856,7 @@
                                     <i data-feather="monitor" class="icon fea icon-md-sm"></i>
                                 </div>
                                 <div class="content">
-                                    <h6 class="title mb-0">Developing</h6>
+                                    <h3 class="as-h6 title mb-0">Developing</h3>
                                 </div>
                             </div>
                         </div>
@@ -871,7 +873,7 @@
                                     <i data-feather="wind" class="icon fea icon-md-sm"></i>
                                 </div>
                                 <div class="content">
-                                    <h6 class="title mb-0">Windsurfing</h6>
+                                    <h3 class="as-h6 title mb-0">Windsurfing</h3>
                                 </div>
                             </div>
                         </div>
@@ -888,7 +890,7 @@
                                     <i data-feather="map" class="icon fea icon-md-sm"></i>
                                 </div>
                                 <div class="content">
-                                    <h6 class="title mb-0">MTB XC</h6>
+                                    <h3 class="as-h6 title mb-0">MTB XC</h3>
                                 </div>
                             </div>
                         </div>
@@ -905,7 +907,7 @@
                                     <i data-feather="user-check" class="icon fea icon-md-sm"></i>
                                 </div>
                                 <div class="content">
-                                    <h6 class="title mb-0">Martial arts</h6>
+                                    <h3 class="as-h6 title mb-0">Martial arts</h3>
                                 </div>
                             </div>
                         </div>
@@ -922,7 +924,7 @@
                                     <i data-feather="cloud-snow" class="icon fea icon-md-sm"></i>
                                 </div>
                                 <div class="content">
-                                    <h6 class="title mb-0">Snowboard</h6>
+                                    <h3 class="as-h6 title mb-0">Snowboard</h3>
                                 </div>
                             </div>
                         </div>
@@ -938,7 +940,7 @@
                                 <i data-feather="hexagon" class="icon fea icon-md-sm"></i>
                             </div>
                             <div class="content">
-                                <h6 class="title mb-0">Gym</h6>
+                                <h3 class="as-h6 title mb-0">Gym</h3>
                             </div>
                         </div>
                     </div>
@@ -953,7 +955,7 @@
                                 <i data-feather="box" class="icon fea icon-md-sm"></i>
                             </div>
                             <div class="content">
-                                <h6 class="title mb-0">Games</h6>
+                                <h3 class="as-h6 title mb-0">Games</h3>
                             </div>
                         </div>
                     </div>
@@ -969,7 +971,7 @@
                                     <i data-feather="target" class="icon fea icon-md-sm"></i>
                                 </div>
                                 <div class="content">
-                                    <h6 class="title mb-0">Travel</h6>
+                                    <h3 class="as-h6 title mb-0">Travel</h3>
                                 </div>
                             </div>
                         </div>
@@ -986,7 +988,7 @@
             <div class="col-12 text-center">
                 <div data-aos="fade-up" data-aos-duration="800">
                     <div class="section-title">
-                        <h4 class="title title-line text-uppercase mb-4 pb-4">Contact Me</h4>
+                        <h2 class="title title-line text-uppercase mb-4 pb-4">Contact Me</h2>
                         <p class="text-muted mx-auto para-desc mb-0">If you have got any questions, feel free to contact
                             me.</p>
                     </div>
@@ -1001,7 +1003,7 @@
                         <i data-feather="phone" class="fea icon-md"></i>
                     </div>
                     <div class="content mt-4">
-                        <h5 class="title text-uppercase">Phone</h5>
+                        <h3 class="as-h5 title text-uppercase">Phone</h3>
                         <span class="ph" data-ph="173 877 388 84+"></span>
                     </div>
                 </div>
@@ -1013,7 +1015,7 @@
                         <i data-feather="mail" class="fea icon-md"></i>
                     </div>
                     <div class="content mt-4">
-                        <h5 class="title text-uppercase">Email</h5>
+                        <h3 class="as-h5 title text-uppercase">Email</h3>
                         <span class="post" data-email-user="esuoh.erawtfos.md" data-email-website="moc.liamg"></span>
                     </div>
                 </div>
@@ -1025,7 +1027,7 @@
                         <i data-feather="map-pin" class="fea icon-md"></i>
                     </div>
                     <div class="content mt-4">
-                        <h5 class="title text-uppercase">Location</h5>
+                        <h3 class="as-h5 title text-uppercase">Location</h3>
                         <p class="text-muted">Gdynia, Poland</p>
                         <a href="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d148267.9705588541!2d18.32339710596464!3d54.50374389709531!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46fda145071ed789%3A0xdee2f99989236636!2sGdynia!5e0!3m2!1spl!2spl!4v1602077848144!5m2!1spl!2spl"
                            class="video-play-icon text-primary">View on Google map</a>
